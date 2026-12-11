@@ -153,17 +153,18 @@ export const PROJECTS: Project[] = [
     githubUrl: "https://hemantadwani1.github.io/commit-and-pray",
     featured: true,
   },
-  // {
-  //   id: "atlas-analytics",
-  //   title: "Atlas Analytics",
-  //   description:
-  //     "A dashboard UI for a B2B analytics product — dense data tables, saved views, and accessible chart components.",
-  //   image:
-  //     "https://images.unsplash.com/photo-1551288049-a5c8b7ba9b0c?q=80&w=1200&auto=format&fit=crop",
-  //   tags: ["React", "TypeScript", "Recharts"],
-  //   liveUrl: "https://example.com/atlas-analytics",
-  //   githubUrl: "https://github.com/alexmorgan/atlas-analytics",
-  // },
+  {
+    id: "last_light",
+    title: "Last Light",
+    description:
+      "A random fu play game to find the last light IYKYK",
+    image:
+      "/commit-and-pray/Websites/Coaching/last_light.png",
+    tags: ["React", "TypeScript", "Recharts"],
+    liveUrl: "Websites/Last_Light/index.html",
+    githubUrl: "https://hemantadwani1.github.io/commit-and-pray",
+    featured: true,
+  },
   // {
   //   id: "field-notes-studio",
   //   title: "Field Notes Studio",
